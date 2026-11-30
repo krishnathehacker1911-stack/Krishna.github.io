@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of K. Navaneeth Krishna, Computer Science Engineering student.">
+  <title>K. Navaneeth Krishna | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #090d18; --panel: #111a2d; --text: #eef3ff; --muted: #a8b4cc;
+      --accent: #70a5ff; --accent2: #9c82ff; --line: #25324a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--text);
+      background: radial-gradient(circle at 80% 0%, #1b2450 0, transparent 34%), var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1050px, 90%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 5; background: #090d18eF; border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: .3px; }
+    .brand span { color: var(--accent); }
+    .navlinks { display: flex; gap: 20px; flex-wrap: wrap; font-size: .92rem; color: var(--muted); }
+    .navlinks a:hover, .link:hover { color: var(--accent); }
+    .hero { padding: 105px 0 85px; display: grid; grid-template-columns: 1.5fr .8fr; align-items: center; gap: 45px; }
+    .eyebrow { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); line-height: 1.06; margin: 14px 0; }
+    h1 span { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; color: transparent; }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 650px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--line); font-weight: 700; display: inline-block; }
+    .primary { background: linear-gradient(100deg, #477fe4, #8065e8); border: 0; }
+    .profile { background: linear-gradient(145deg, #172542, #101727); border: 1px solid #344567; border-radius: 24px; padding: 28px; text-align: center; box-shadow: 0 25px 70px #0005; }
+    .avatar { width: 125px; height: 125px; margin: 0 auto 15px; border-radius: 50%; display: grid; place-items: center; font-size: 2.7rem; font-weight: 800; color: white; background: linear-gradient(135deg, #477fe4, #9b72ed); }
+    .profile p { color: var(--muted); margin: 5px 0; }
+    section { padding: 62px 0; }
+    .section-title { font-size: 2rem; margin: 0 0 8px; }
+    .section-sub { color: var(--muted); margin: 0 0 26px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: #111a2dcc; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .card h3 { margin: 0 0 8px; }
+    .card p { color: var(--muted); margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag { padding: 7px 12px; border-radius: 999px; background: #172747; border: 1px solid #2c4268; color: #cbdcff; font-size: .9rem; }
+    .project { display: flex; flex-direction: column; gap: 12px; }
+    .project .link { color: var(--accent); font-weight: 700; }
+    footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); text-align: center; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; padding: 70px 0 50px; }
+      .profile { max-width: 360px; }
+      .grid { grid-template-columns: 1fr; }
+      nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      .navlinks { gap: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">NK<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">Computer Science Engineering Student</div>
+        <h1>Hi, I'm <span>K. Navaneeth Krishna</span></h1>
+        <p class="lead">I'm a CSE student interested in building practical technology, exploring cybersecurity, and learning through projects and hackathons.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <aside class="profile">
+        <div class="avatar">NK</div>
+        <h2>K. Navaneeth Krishna</h2>
+        <p>Student • Developer • Learner</p>
+        <p>Open to hackathons and collaboration</p>
+      </aside>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-sub">A little about my interests and what I'm working towards.</p>
+      <div class="card">
+        <p>I'm pursuing a B.Tech in Computer Science Engineering. I enjoy learning programming, exploring cybersecurity, and turning ideas into working prototypes. I'm looking forward to collaborating with others, solving real-world problems, and improving my skills through hackathons.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-sub">Edit this list to include only technologies you can confidently discuss.</p>
+      <div class="tags">
+        <span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span>
+        <span class="tag">Cybersecurity fundamentals</span><span class="tag">Arduino</span>
+        <span class="tag">HTML & CSS — add if familiar</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Selected work and practical learning.</p>
+      <div class="grid">
+        <article class="card project">
+          <h3>Electricity Generation Using Footsteps</h3>
+          <p>A prototype project exploring how piezoelectric discs can convert pressure from footsteps into electrical energy. The project focuses on energy generation, storage, and monitoring.</p>
+          <div class="tags"><span class="tag">Arduino</span><span class="tag">Piezoelectric sensors</span><span class="tag">Embedded systems</span></div>
+          <span class="link">Project details / GitHub: ADD YOUR REPOSITORY LINK</span>
+        </article>
+        <article class="card project">
+          <h3>More projects coming soon</h3>
+          <p>Add your programming, web development, cybersecurity, or hackathon projects here. Include what problem it solves and what you contributed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education & Learning</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>B.Tech — Computer Science Engineering</h3>
+          <p>ADD YOUR COLLEGE NAME</p>
+          <p>ADD YOUR EXPECTED GRADUATION YEAR</p>
+        </article>
+        <article class="card">
+          <h3>Certifications & Workshops</h3>
+          <p>Add your cybersecurity courses, workshops, bootcamps, and certificates. Include the provider and year where possible.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-sub">I'm interested in hackathons, learning opportunities, and collaborative projects.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me</a>
+        <a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="section-sub" style="margin-top:18px">Before publishing, replace every ALL-CAPS placeholder with your real details.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> K. Navaneeth Krishna • Built with HTML & CSS</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
